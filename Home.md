@@ -2,7 +2,7 @@
 
 ### B1: cấu hình thông tin:
 
-git config --global user.name "Tên của bạn"
+git config --global user.name "Tên của bạn" <br>
 git config --global user.email "Email của bạn"
 
 ### B2: truy cập vào dự án cục bộ (trên máy)
