@@ -14,3 +14,6 @@ git remote add origin + link to repository in github
 ### B4: git init -> git add . -> git commit -m "mess"
 
 ### B5: push: git push -u origin master/main
+--------------------------------------------------------
+## **Sau khi đã push file lên, từ giờ khi có các thay đổi ở file cục bộ, để cập nhật lên github: **
+### Thực hiện : git add .  >  git commit -m "mess"  >  git push
