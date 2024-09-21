@@ -9,7 +9,7 @@ git config --global user.email "Email của bạn"
 vd:  cd /c/java/thuchanh189
 
 ### B3:  Kết nối repository cục bộ với GitHub <br>
-git remote add origin 
+git remote add origin + link to repository in github
 
 ### B4: git init -> git add . -> git commit -m "mess"
 
