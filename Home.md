@@ -21,4 +21,4 @@ git remote add origin + link to repository in github
 --------------------------------------------------------
 ## ## PULL - lấy file về máy <br>
 b1: tạo 1 thư mục mới để lưu respository, di chuyển tới thư mục dó (cd) <br>
-b2: git clone https://github.com/username/repository-name.git
+b2: git clone link_to_respository
