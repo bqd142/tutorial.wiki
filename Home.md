@@ -19,6 +19,6 @@ git remote add origin + link to repository in github
 ## **Sau khi đã push file lên, từ giờ khi có các thay đổi ở file cục bộ, để cập nhật lên github: **
 ### Thực hiện : git add .  >  git commit -m "mess"  >  git push
 --------------------------------------------------------
-PULL - lấy file về máy
+## ## PULL - lấy file về máy <br>
 b1: tạo 1 thư mục mới để lưu respository, di chuyển tới thư mục dó (cd) <br>
 b2: git clone https://github.com/username/repository-name.git
