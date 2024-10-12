@@ -1,4 +1,4 @@
-##<span style="color: red;"> Push code lên github </span>
+## Push code lên github 
 
 ### B1: cấu hình thông tin:
 
