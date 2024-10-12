@@ -1,4 +1,4 @@
-## **các bươc để push file lên github: **
+## Push code lên github
 
 ### B1: cấu hình thông tin:
 
@@ -16,7 +16,7 @@ git remote add origin + link to repository in github
 
 ### B5: push: git push -u origin master/main
 --------------------------------------------------------
-## **cập nhật code lên respository: **
+## cập nhật code lên respository: 
 ### Thực hiện : git add .  >  git commit -m "mess"  >  git push
 --------------------------------------------------------
 ## ## CLONE - lấy code về máy <br>
