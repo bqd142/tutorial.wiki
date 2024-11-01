@@ -1,6 +1,7 @@
 ### B1: tại thẻ form, thêm thuộc tính: ```html enctype="multipart/form-data"```
 ### B2: với ô chọn file ảnh, có thuộc tính: name="txtavatar"
 + Tại controller:
+để kiểm tra file đã ảnh đã được chọn hay chưa, sử dụng :```html empty($_FILES['txtavatar']['name']) ```
 sử dụng phương thức move_uploaded_file để chuyển ảnh đã chọn sang thư mục lưu trữ ảnh.  
 ```html
 move_uploaded_file($_FILES['txtavatar']['tmp_name'],'../upload/'.$_FILES['txtavatar']['name']);
