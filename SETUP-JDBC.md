@@ -2,12 +2,10 @@ I - tạo tài khoản sa của sql sever
 <details>
   <summary>Nhấn vào đây để xem đoạn mã</summary>
 B1: vào bằng window authentication <br>
-B2: chuột phải vào sever -> properti <br>
+B2: chuột phải vào sever -> properties <br>
 B3: tại phần security/ server authentication <br>
      -> chọn SQL Sever and Windows Authentication mode -> OK <br>
-
 B4: vào SQL Sever configuration, restart sever <br>
-
 B5: (làm lại bước 1) <br>
 B6: Security -> Logins -> sa -> chuột phải chọn properties <br>
 B7: tại general : đổi password <br>
