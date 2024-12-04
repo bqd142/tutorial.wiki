@@ -1,5 +1,5 @@
 
-[file jar kết nối jdbc](https://drive.google.com/drive/folders/10Gkrfx8VCY8jKoulfeuML79RYOtJTLEt)
+[file jar kết nối jdbc](https://drive.google.com/drive/folders/10Gkrfx8VCY8jKoulfeuML79RYOtJTLEt) <br>
 I - tạo tài khoản sa của sql sever
 <details>
   <summary>Nhấn vào đây để xem đoạn mã</summary>
