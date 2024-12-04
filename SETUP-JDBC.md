@@ -1,19 +1,19 @@
 I - tạo tài khoản sa của sql sever
 <details>
   <summary>Nhấn vào đây để xem đoạn mã</summary>
-B1: vào bằng window authentication
-B2: chuột phải vào sever -> properti
-B3: tại phần security/ server authentication
-	-> chọn SQL Sever and Windows Authentication mode -> OK
+B1: vào bằng window authentication <br>
+B2: chuột phải vào sever -> properti <br>
+B3: tại phần security/ server authentication <br>
+     -> chọn SQL Sever and Windows Authentication mode -> OK <br>
 
-B4: vào SQL Sever configuration, restart sever 
+B4: vào SQL Sever configuration, restart sever <br>
 
-B5: (làm lại bước 1)
-B6: Security -> Logins -> sa -> chuột phải chọn properties
-B7: tại general : đổi password
-	tại Status: login chọn Enabled
-				Permission...... chọn Grant
-	-> ok -> chuột phải sa -> refesh
+B5: (làm lại bước 1) <br>
+B6: Security -> Logins -> sa -> chuột phải chọn properties <br>
+B7: tại general : đổi password <br>
+	tại Status: login chọn Enabled <br>
+	    Permission...... chọn Grant <br>
+	-> ok -> chuột phải sa -> refesh <br>
 B8: disconnect(biểu tượng X giắc cắm ở trên sever ) rồi đăng nhập lại bằng tài khoản sa mới
 </details>
 II - Kiểm tra kết nối
