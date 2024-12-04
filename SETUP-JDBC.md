@@ -18,7 +18,7 @@ B8: disconnect(biểu tượng X giắc cắm ở trên sever ) rồi đăng nh�
 </details>
 
 # II - Kiểm tra kết nối
-+ Tạo 1 project, tại hàm main, xoá main và thay thế bằng:
+Tạo 1 project, tại hàm main, xoá main và thay thế bằng:
 <details>
   <summary>Nhấn vào đây để xem đoạn mã</summary>
 
