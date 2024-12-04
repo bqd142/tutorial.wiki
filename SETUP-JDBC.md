@@ -1,6 +1,6 @@
 
 [file jar kết nối jdbc](https://drive.google.com/drive/folders/10Gkrfx8VCY8jKoulfeuML79RYOtJTLEt) <br>
-I - tạo tài khoản sa của sql sever
+# I - tạo tài khoản sa của sql sever
 <details>
   <summary>Nhấn vào đây để xem đoạn mã</summary>
 B1: vào bằng window authentication <br>
@@ -16,7 +16,7 @@ B7: tại general : đổi password <br>
 	-> ok -> chuột phải sa -> refesh <br>
 B8: disconnect(biểu tượng X giắc cắm ở trên sever ) rồi đăng nhập lại bằng tài khoản sa mới
 </details>
-II - Kiểm tra kết nối
+# II - Kiểm tra kết nối
 + Tạo 1 project, tại hàm main, xoá main và thay thế bằng:
 <details>
   <summary>Nhấn vào đây để xem đoạn mã</summary>
