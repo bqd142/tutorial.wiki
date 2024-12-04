@@ -16,6 +16,7 @@ B7: tại general : đổi password <br>
 	-> ok -> chuột phải sa -> refesh <br>
 B8: disconnect(biểu tượng X giắc cắm ở trên sever ) rồi đăng nhập lại bằng tài khoản sa mới
 </details>
+
 # II - Kiểm tra kết nối
 + Tạo 1 project, tại hàm main, xoá main và thay thế bằng:
 <details>
