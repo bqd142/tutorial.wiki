@@ -52,6 +52,29 @@ vd:
     }
 ```
 
+### **vd: Xoá**
+```java
+ private void txtdeleteActionPerformed(java.awt.event.ActionEvent evt) {                                          
+        for(SV ob : dssv){
+            if(ob.getMSV().equalsIgnoreCase(txtmsv.getText()))
+                dssv.remove(ob);
+        }
+    } 
+```
+### **vd: Sửa**
+```java
+     private void txtsuaActionPerformed(java.awt.event.ActionEvent evt) {                                       
+        int SL_row = txttable.getSelectedRow();
+        dssv.remove(SL_row);
+        SV ob = new SV(txtmsv.getText(),txtname.getText(),Float.parseFloat(txtgpa.getText()));
+        dssv.add(SL_row, ob);
+        txtmsv.setText("");
+        txtname.setText("");
+        txtgpa.setText("");
+    }     
+```
+
+
 # EXTRA
 + thiết lập event khi chọn giá trị trong combobox 
 ```java
