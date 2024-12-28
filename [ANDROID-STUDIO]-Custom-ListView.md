@@ -1,6 +1,6 @@
 # I - Khái quát
 Một `Custome ListView` bao gồm 5 thành phần chính　<br>
-1. Class chứa những thuộc tính mà đối tượng hiển hiện trên `ListView` (cùng mục với `MainActivity`） <br>　
+1. Class chứa những thuộc tính mà đối tượng hiển hiện trên `ListView` (cùng mục với `MainActivity`）<br>　
 2. `Custom Layout` (các dòng tự thiết kế)  (cùng mục với `activity_main.xml`)  <br>
 3. `Custom Adapter` (cùng mục với `MainActivity`) <br>
 4. 2 class mặc định: `MainActivity` và `activity_main.xml` <br>
