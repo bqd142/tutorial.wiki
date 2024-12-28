@@ -17,7 +17,7 @@ ArrayList<String> ListObject = new ArrayList<>();
 ```
 </details>
 
-3. Tạo ArrayAdapter kết nối với ArrayList, đồng thời kết nối ListView với adapter
+3. Tạo `ArrayAdapter` kết nối với `ArrayList`, đồng thời kết nối `ListView` với `adapter`
 <details>
   <summary>Xem Code</summary>
 
