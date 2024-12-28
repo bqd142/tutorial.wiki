@@ -57,3 +57,13 @@ public int getCount() {
     }
 
 ```
+
+B4: Tại `MainActivity`
++ design gồm 1 `ListView` , đặt id, ánh xạ
++ Tạo  `ArrayList` chứa các đối tượng thuộc class TraiCay -> thêm các đối tượng vào `ArrayList` -> tạo đối tượng `Adapter Custom` -> `setAdapter` cho `ListView`
+ ```java
+ArrayList<Traicay> List_Traicay = new ArrayList<Traicay>();
+List_Traicay.add(new Traicay(R.drawable.bo,"Bo ngon bo re","bo"));
+Traicay_adapter adapter = new Traicay_adapter(R.layout.dongtraicay,this,List_Traicay);
+lsvTraicay.setAdapter(adapter);
+``` 
