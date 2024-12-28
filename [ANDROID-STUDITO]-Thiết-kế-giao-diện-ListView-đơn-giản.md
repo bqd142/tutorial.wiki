@@ -1,8 +1,8 @@
 # A - Thiết kế giao diện  
 
-## B1: Tạo giao diện ListView, đặt id  
+### B1: Tạo giao diện ListView, đặt id  
 
-## B2: Xử Lý trong MainActivity  
+### B2: Xử Lý trong MainActivity  
 1. Tạo đối tượng `ListView`, ánh xạ với `ListView` trong giao diện.  
 2. Tạo `ArrayList` chứa dữ liệu hiển thị trên `ListView` (thường là `String`).  
 
@@ -15,7 +15,7 @@ ListObject.add("Toán");
 ListObject.add("Lý");
 ListObject.add("Hoá");
 </details>```
-B3: Tạo ArrayAdapter kết nối với ArrayList, đồng thời kết nối ListView với adapter.
+### B3: Tạo ArrayAdapter kết nối với ArrayList, đồng thời kết nối ListView với adapter.
 <details> <summary>Xem Code</summary>
 java
 Sao chép mã
