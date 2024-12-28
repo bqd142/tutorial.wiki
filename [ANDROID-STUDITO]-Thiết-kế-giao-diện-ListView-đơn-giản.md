@@ -28,3 +28,20 @@ ArrayAdapter<String> adapter = new ArrayAdapter<>(this, android.R.layout.simple_
 ```
 </details>
 
+# B - Tạo sự kiện cho nút Thêm/ Sửa / Xoá  
+### B1: Tạo event lấy vị trí của item khi nhấn vào `ListView`
+1. khai báo biến `int vitri = 0;` (biến toàn cục)
+2. Viết phương thức lấy vị trí khi nhấn vào 1 item của `ListView`
+<details>
+  <summary>Xem Code</summary>
+
+  ```java
+lsvObject.setOnItemClickListener(new AdapterView.OnItemClickListener() {
+            @Override
+            public void onItemClick(AdapterView<?> parent, View view, int position, long id) {
+                vitri = position;
+            }
+        });
+
+```
+</details>
