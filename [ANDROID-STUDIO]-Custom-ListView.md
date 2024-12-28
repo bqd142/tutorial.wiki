@@ -6,4 +6,6 @@ Một `Custome ListView` bao gồm 5 thành phần chính　<br>
 4. 2 class mặc định: `MainActivity` và `activity_main.xml` <br>
 thứ tự thực hiện : 1 -> 2 -> 3 -> 4
 # II - Triển khai
-B1: Tạo class Traicay
+B1: Tạo class chứa những thuộc tính đối tượng hiển thị trên `ListView` <br>
+(Chú ý, thuộc tính đại diện cho Hình ảnh trong thư mục drawable sẽ để kiểu dữ liệu là `int` ) <br>
+sau khi khai báo các thuộc tính, `generate` `contructor` và `setter`, `getter`
