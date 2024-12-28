@@ -1,25 +1,24 @@
-A - Thiết kế giao diện <br>
-B1: Tạo giao diện ListView, đặt id
-B2: Xử Lý trong MainActivity
-   1. tạo đối tượng ListView, ánh xạ với ListView trong giao diện
-   2. tạo ArrayList chứa dữ liệu hiển thị trên ListView (thường là String) 
-   <details>
-     <summary>Xem Code</summary>
+# A - Thiết kế giao diện  
 
-     ```java
-   ArrayList<String> ListObject = new ArrayList<>();
-           ListObject.add("Toán");
-           ListObject.add("Lý");
-           ListObject.add("Hoá");
-   ```
-   </details>
-B3: tạo ArrayAdapter kết nối với ArrayList, đồng thời kết nối ListView với adapter
-<details>
-     <summary>Xem Code</summary>
+## B1: Tạo giao diện ListView, đặt id  
 
-     ```java
-   ArrayAdapter<String> adapter = new ArrayAdapter<>(this, android.R.layout.simple_list_item_1,ListObject);
-        lsvObject.setAdapter(adapter);
-   ```
-   </details>
+## B2: Xử Lý trong MainActivity  
+1. Tạo đối tượng `ListView`, ánh xạ với `ListView` trong giao diện.  
+2. Tạo `ArrayList` chứa dữ liệu hiển thị trên `ListView` (thường là `String`).  
 
+<details>  
+<summary>Xem Code</summary>  
+
+```java
+ArrayList<String> ListObject = new ArrayList<>();
+ListObject.add("Toán");
+ListObject.add("Lý");
+ListObject.add("Hoá");
+</details>
+B3: Tạo ArrayAdapter kết nối với ArrayList, đồng thời kết nối ListView với adapter.
+<details> <summary>Xem Code</summary>
+java
+Sao chép mã
+ArrayAdapter<String> adapter = new ArrayAdapter<>(this, android.R.layout.simple_list_item_1, ListObject);
+lsvObject.setAdapter(adapter);
+</details> ```
