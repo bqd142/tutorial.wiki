@@ -5,15 +5,15 @@
 ### B2: Xử Lý trong MainActivity  
 1. Tạo đối tượng `ListView`, ánh xạ với `ListView` trong giao diện.  
 2. Tạo `ArrayList` chứa dữ liệu hiển thị trên `ListView` (thường là `String`).  
-
 <details>
-  <summary>Nhấn vào đây để xem đoạn mã</summary>
-   ```java
+  <summary>Xem Code</summary>
+
+  ```java
 ArrayList<String> ListObject = new ArrayList<>();
-ListObject.add("Toán");
-ListObject.add("Lý");
-ListObject.add("Hoá");
- 
+        ListObject.add("Toán");
+        ListObject.add("Lý");
+        ListObject.add("Hoá");
+
+```
 </details>
-  ```
 
