@@ -45,3 +45,33 @@ lsvObject.setOnItemClickListener(new AdapterView.OnItemClickListener() {
 
 ```
 </details>
+
+### B2: tạo event khi nhấn các nút Thêm/sửa/xoá
+ ```java
+btnAdd.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                String Object = edtObject.getText().toString();
+                ListObject.add(Object);
+                adapter.notifyDataSetChanged();
+            }
+        });
+
+        btnUpdate.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                String Object = edtObject.getText().toString();
+                ListObject.set(vitri,Object);
+                adapter.notifyDataSetChanged();
+            }
+        });
+
+        btnDelete.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                ListObject.remove(vitri);
+                adapter.notifyDataSetChanged();
+            }
+        });
+
+```
