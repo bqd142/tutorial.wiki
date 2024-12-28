@@ -8,4 +8,9 @@ thứ tự thực hiện : 1 -> 2 -> 3 -> 4
 # II - Triển khai
 B1: Tạo class chứa những thuộc tính đối tượng hiển thị trên `ListView` <br>
 (Chú ý, thuộc tính đại diện cho Hình ảnh trong thư mục drawable sẽ để kiểu dữ liệu là `int` ) <br>
-sau khi khai báo các thuộc tính, `generate` `contructor` và `setter`, `getter`
+Sau khi khai báo các thuộc tính, `generate` `contructor` và `setter`, `getter`
+vd: 
+ ```java
+ private String ten, Mota;
+ private int Hinh;
+```
