@@ -14,7 +14,7 @@ ArrayList<String> ListObject = new ArrayList<>();
 ListObject.add("Toán");
 ListObject.add("Lý");
 ListObject.add("Hoá");
-</details>
+</details>```
 B3: Tạo ArrayAdapter kết nối với ArrayList, đồng thời kết nối ListView với adapter.
 <details> <summary>Xem Code</summary>
 java
