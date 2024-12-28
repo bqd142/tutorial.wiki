@@ -18,5 +18,13 @@ ArrayList<String> ListObject = new ArrayList<>();
 </details>
 
 3. Tạo ArrayAdapter kết nối với ArrayList, đồng thời kết nối ListView với adapter
+<details>
+  <summary>Xem Code</summary>
 
+  ```java
+ArrayAdapter<String> adapter = new ArrayAdapter<>(this, android.R.layout.simple_list_item_1,ListObject);
+        lsvObject.setAdapter(adapter);
+
+```
+</details>
 
