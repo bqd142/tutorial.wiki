@@ -1,4 +1,4 @@
-# A - Thiết kế giao diện  
+# A - Hiển thị ListView từ ArrayList  
 
 ### B1: Tạo giao diện ListView, đặt id  
 
@@ -16,4 +16,7 @@ ArrayList<String> ListObject = new ArrayList<>();
 
 ```
 </details>
+
+3. Tạo ArrayAdapter kết nối với ArrayList, đồng thời kết nối ListView với adapter
+
 
