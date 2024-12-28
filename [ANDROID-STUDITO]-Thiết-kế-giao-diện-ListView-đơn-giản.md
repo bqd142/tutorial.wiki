@@ -41,8 +41,7 @@ btnAdd.setOnClickListener(new View.OnClickListener() {
                 adapter.notifyDataSetChanged();
             }
         });
-
-        btnUpdate.setOnClickListener(new View.OnClickListener() {
+btnUpdate.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 String Object = edtObject.getText().toString();
@@ -50,8 +49,7 @@ btnAdd.setOnClickListener(new View.OnClickListener() {
                 adapter.notifyDataSetChanged();
             }
         });
-
-        btnDelete.setOnClickListener(new View.OnClickListener() {
+btnDelete.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 ListObject.remove(vitri);
