@@ -18,7 +18,7 @@ vd:
 B2: Tạo `Custom Layout` cho các dòng trong `ListView`
 + chuột phải `Layout -> new -> Layout Resource File`
 + thiết kế giao diện theo yêu cầu, đặt id cho các đối tượng
-+ `layout_height = wrap_content`
++ `layout_height = wrap_content` <br>
 B3: Tạo `Custom Adapter`
 + chuột phải vào `package dự án -> new -> Java Class` -> đặt tên vd: `Adapter_Traicay`
 + extends BaseAdapter, triển khai các abtract class của interface này
