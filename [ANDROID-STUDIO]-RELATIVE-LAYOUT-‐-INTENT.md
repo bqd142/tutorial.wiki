@@ -19,9 +19,9 @@
 `android:layout_alignRight="@id/id_object" `→ Canh phải của đối tượng trùng với đối tượng khác
 
 ## 3. Chuyển đổi giữa 2 màn hình <br>
-B1: Tạo 2 activity.
-B2: Tạo 2 giao diện, tại mỗi giao diện có 1 button thực hiện nhiệm vụ chuyển đổi giữa 2 màn hình
-B3: tại main của mỗi giao diện: ánh xạ, tạo sự kiện khi click vào button
+B1: Tạo 2 activity. <br>
+B2: Tạo 2 giao diện, tại mỗi giao diện có 1 button thực hiện nhiệm vụ chuyển đổi giữa 2 màn hình <br>
+B3: tại main của mỗi giao diện: ánh xạ, tạo sự kiện khi click vào button <br>
  ```java
 Button btnnext;
 @Override
