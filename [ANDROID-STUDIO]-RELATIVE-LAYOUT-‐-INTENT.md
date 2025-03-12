@@ -17,3 +17,25 @@
 `android:layout_alignBottom="@id/id_object" `→ Canh đáy của đối tượng trùng với đối tượng khác
 `android:layout_alignLeft="@id/id_object" `→ Canh trái của đối tượng trùng với đối tượng khác
 `android:layout_alignRight="@id/id_object" `→ Canh phải của đối tượng trùng với đối tượng khác
+
+## 3. Chuyển đổi giữa 2 màn hình <br>
+B1: Tạo 2 activity.
+B2: Tạo 2 giao diện, tại mỗi giao diện có 1 button thực hiện nhiệm vụ chuyển đổi giữa 2 màn hình
+B3: tại main của mỗi giao diện: ánh xạ, tạo sự kiện khi click vào button
+ ```java
+Button btnnext;
+@Override
+protected void onCreate(Bundle savedInstanceState) {
+   super.onCreate(savedInstanceState);
+   setContentView(R.layout.activity_main);
+   btnnext =(Button) findViewById(R.id.buttonNext);
+   btnnext.setOnClickListener(new View.OnClickListener() {
+       @Override
+       public void onClick(View v) {
+           Intent mh2 = new Intent(MainActivity.this, mh2.class);
+           startActivity(mh2);
+       }
+   });
+}
+```
+
