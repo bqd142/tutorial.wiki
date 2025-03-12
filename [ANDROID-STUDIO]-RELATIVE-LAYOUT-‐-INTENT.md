@@ -1,4 +1,4 @@
-`**Căn chỉnh theo đối tượng khác**`
+`**Căn chỉnh theo đối tượng khác**` <br>
 `android:layout_above="@id/id_object" ` → Đặt đối tượng phía trên một đối tượng khác
 `android:layout_below="@id/id_object" `→ Đặt đối tượng phía dưới một đối tượng khác
 `android:layout_toLeftOf="@id/id_object" `→ Đặt đối tượng bên trái một đối tượng khác
