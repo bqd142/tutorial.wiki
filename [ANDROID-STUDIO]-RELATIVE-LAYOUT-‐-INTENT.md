@@ -1,8 +1,8 @@
 ## 1. Căn chỉnh theo lề của RelativeLayout
 `android:layout_alignParentTop="true"  ` → Căn đối tượng lên trên cùng <br>
 `android:layout_alignParentBottom="true" ` → Căn đối tượng xuống dưới cùng <br>
-`android:layout_alignParentLeft="true" ` hoặc android:layout_alignParentStart="true" → Căn về bên trái <br>
-`android:layout_alignParentRight="true" ` hoặc android:layout_alignParentEnd="true" → Căn về bên phải <br>
+`android:layout_alignParentLeft="true" ` hoặc `android:layout_alignParentStart="true" ` → Căn về bên trái <br>
+`android:layout_alignParentRight="true" ` hoặc `android:layout_alignParentEnd="true" `→ Căn về bên phải <br>
 `android:layout_centerHorizontal="true" ` → Căn giữa theo chiều ngang <br>
 `android:layout_centerVertical="true" ` → Căn giữa theo chiều dọc <br>
 `android:layout_centerInParent="true" ` → Căn giữa cả hai chiều <br>
